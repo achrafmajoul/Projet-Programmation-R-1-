@@ -1,0 +1,8 @@
+"0","library(knitr)"
+"0","library(shiny)"
+"0","library(shinydashboard)"
+"0","library(readr)"
+"0","library(ggplot2)"
+"0","library(DT)"
+"0","library(dplyr)"
+"0","dataset <- read_csv(""C:/Users/21624/Desktop/TEK-UP/2ème année/Semestre 2/Projet.BI/Projet/heart.csv"")"

@@ -1,0 +1,4 @@
+"0","M_HR<- data %>%"
+"0","  arrange(MaxHR) %>%"
+"0","  slice_head(n=5)"
+"0","kable(M_HR)"

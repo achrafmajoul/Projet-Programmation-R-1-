@@ -1,0 +1,4 @@
+"0","h0<- dataset %>%"
+"0","    filter(Sex== ""M"" & HeartDisease ==1 ) %>%"
+"0","     count(Sex)"
+"0","  kable(h0)"

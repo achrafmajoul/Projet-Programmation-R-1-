@@ -1,0 +1,5 @@
+"0","dataset %>%"
+"0","  s<- filter(Sex== ""M"" & HeartDisease ==1 ) %>%"
+"0","  count(sex)"
+"2","Erreur : objet 'Sex' introuvable
+"
